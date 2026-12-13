@@ -1,0 +1,8 @@
+site_name: AI Companion App Notes
+site_description: Plain-English notes for comparing AI companion apps
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Free tiers and pricing: pricing.md
+  - Privacy checklist: privacy.md
